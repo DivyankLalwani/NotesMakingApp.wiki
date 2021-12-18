@@ -4,3 +4,7 @@ Welcome to the NotesMakingApp wiki!
 #** Hardware Requirements**:- Open Source Linux 64 bit OS 8GB RAM 1TB HDD
 
 # **Software Requirements**:- Android Studio 4.1..0 Android SDK Android Emulator Java Development Kit 1.8 Android 5.0(mi API 24)
+![](https://github.com/DivyankLalwani/NotesMakingApp/blob/main/screenshots/first%20page%20sdl%20app.png)
+![](https://github.com/DivyankLalwani/NotesMakingApp/blob/main/screenshots/Second%20page%20sdl%20project.png)
+![](https://github.com/DivyankLalwani/NotesMakingApp/blob/main/screenshots/miscelleanous.png)![](https://github.com/DivyankLalwani/NotesMakingApp/blob/main/screenshots/sdl%20project%20delete%20note.png)
+
